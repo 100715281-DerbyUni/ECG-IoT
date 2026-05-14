@@ -1,0 +1,12 @@
+<h2>Patient</h2>
+{{Patient}}
+
+<h2>ECGs</h2>
+<ul>
+    {% for ecg in ECGs %}
+        <li>
+            [{{ecg.timestamp}}]: {{ecg.reading}} 
+        </li>    
+    
+    {% endfor %}
+</ul>

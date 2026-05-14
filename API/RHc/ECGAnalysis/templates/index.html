@@ -1,0 +1,11 @@
+<h1>Patients </h1>
+
+<ul>
+    {% if Patients %}
+        {% for patient in Patients %}
+            <li>
+                <a href="patients/view/{{patient.name}}">{{patient}}</a>
+            </li>    
+        {% endfor %}
+    {% endif %}
+</ul>
